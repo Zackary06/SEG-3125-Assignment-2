@@ -7,5 +7,5 @@ import react from '@vitejs/plugin-react'
 // For Netlify or Vercel (and `npm run dev` / `npm run preview`) leave base as '/'.
 export default defineConfig({
   plugins: [react()],
-  base: '/',
+  base: '/SEG-3125-Assignment-2/',
 })
