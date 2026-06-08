@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="64" height="64">
+  <rect width="24" height="24" rx="6" fill="#15604D"/>
+  <!-- scissors (Feather "scissors") -->
+  <g fill="none" stroke="#E0922F" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="6" cy="6" r="2.2"/>
+    <circle cx="6" cy="18" r="2.2"/>
+    <line x1="20" y1="4" x2="8.1" y2="15.9"/>
+    <line x1="14.5" y1="14.5" x2="20" y2="20"/>
+    <line x1="8.1" y1="8.1" x2="12" y2="12"/>
+  </g>
+</svg>
